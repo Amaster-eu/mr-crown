@@ -1,0 +1,62 @@
+{
+  "configVersion": 1,
+  "timestamp": 1797243263169,
+  "index": "/mr-crown/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/mr-crown/chunk-C59l8892.js",
+        "/mr-crown/chunk-DvTMUWs-.js",
+        "/mr-crown/chunk-aHqdScE4.js",
+        "/mr-crown/icons/icon-180.png",
+        "/mr-crown/icons/icon-192.png",
+        "/mr-crown/icons/icon-512.png",
+        "/mr-crown/icons/icon.svg",
+        "/mr-crown/index.html",
+        "/mr-crown/main-4ROLRL3M.js",
+        "/mr-crown/manifest.webmanifest",
+        "/mr-crown/styles-2DHIKFNU.css"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/mr-crown/chunk-C59l8892.js": "318665b29d148847dfe1542f4d34c9fab4c868b7",
+    "/mr-crown/chunk-DvTMUWs-.js": "282f45507e3249fe42ff85febda63fc110e77005",
+    "/mr-crown/chunk-aHqdScE4.js": "a6a86783621dd292fc0890cbffcecf113b930960",
+    "/mr-crown/icons/icon-180.png": "9446f8b557fb7db117089c519970970d53df5fa9",
+    "/mr-crown/icons/icon-192.png": "4b98cb224306e02b0e81b578488cea25eada5645",
+    "/mr-crown/icons/icon-512.png": "f559a7c2a84a546beb8b26890bed9d9e84b59458",
+    "/mr-crown/icons/icon.svg": "f7dec5b48e1ef59261debb039b31e4c7e93c5320",
+    "/mr-crown/index.html": "bb2b077e1091eb4c242fc3272c3ba2e38f3b9036",
+    "/mr-crown/main-4ROLRL3M.js": "9246cf2444a22b0e65baa506981ad067f5402321",
+    "/mr-crown/manifest.webmanifest": "aa543b32956f06394534f2c7cb4f879080623739",
+    "/mr-crown/styles-2DHIKFNU.css": "498dc7add48e3e93159130bdfed55f8c0214bd0d"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
