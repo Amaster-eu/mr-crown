@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797243355916,
+  "timestamp": 1797244900159,
   "index": "/mr-crown/index.html",
   "assetGroups": [
     {
@@ -11,34 +11,62 @@
         "ignoreVary": true
       },
       "urls": [
-        "/mr-crown/chunk-C59l8892.js",
-        "/mr-crown/chunk-DvTMUWs-.js",
-        "/mr-crown/chunk-aHqdScE4.js",
+        "/mr-crown/chunk-BGuzqTPa.js",
+        "/mr-crown/chunk-BM8fj-zl.js",
+        "/mr-crown/chunk-BUF9xJcM.js",
+        "/mr-crown/chunk-BwiBo9FH.js",
+        "/mr-crown/chunk-BzCoKvv6.js",
+        "/mr-crown/chunk-CtFrq8j7.js",
+        "/mr-crown/chunk-DVqDrKk1.js",
+        "/mr-crown/chunk-DxrdlfH1.js",
+        "/mr-crown/chunk-cmpbMPEl.js",
         "/mr-crown/icons/icon-180.png",
         "/mr-crown/icons/icon-192.png",
         "/mr-crown/icons/icon-512.png",
         "/mr-crown/icons/icon.svg",
         "/mr-crown/index.html",
-        "/mr-crown/main-4ROLRL3M.js",
+        "/mr-crown/main-UWYY4VVH.js",
         "/mr-crown/manifest.webmanifest",
-        "/mr-crown/styles-2DHIKFNU.css"
+        "/mr-crown/styles-ZRP2EFKT.css"
       ],
       "patterns": []
     }
   ],
-  "dataGroups": [],
+  "dataGroups": [
+    {
+      "name": "photos",
+      "patterns": [
+        "https:\\/\\/ztbxpdjquiibjsqirnsb\\.supabase\\.co\\/storage\\/v1\\/object\\/public\\/history-photos\\/.*"
+      ],
+      "strategy": "performance",
+      "maxSize": 200,
+      "maxAge": 7776000000,
+      "timeoutMs": 10000,
+      "cacheOpaqueResponses": true,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
   "hashTable": {
-    "/mr-crown/chunk-C59l8892.js": "318665b29d148847dfe1542f4d34c9fab4c868b7",
-    "/mr-crown/chunk-DvTMUWs-.js": "282f45507e3249fe42ff85febda63fc110e77005",
-    "/mr-crown/chunk-aHqdScE4.js": "a6a86783621dd292fc0890cbffcecf113b930960",
+    "/mr-crown/chunk-BGuzqTPa.js": "8fd9b42c0dd1c0174d7f99bcc0fdfb2ccfc7eba8",
+    "/mr-crown/chunk-BM8fj-zl.js": "61530018d3d8d420fa260ed35c6a0aa67fabce27",
+    "/mr-crown/chunk-BUF9xJcM.js": "b55c54fe978b0d09a5363e06647a08250120fc94",
+    "/mr-crown/chunk-BwiBo9FH.js": "cdb38206ddefd41e2c40e787e9553619cb7598aa",
+    "/mr-crown/chunk-BzCoKvv6.js": "2966299dd0ba0343df2b8fb4fdcd72d0faf8a683",
+    "/mr-crown/chunk-CtFrq8j7.js": "90429cef944b1c94133f684f01bdd1cfda1a6c7a",
+    "/mr-crown/chunk-DVqDrKk1.js": "c7a56ea1d6024350b095618b935b4e83553a0e42",
+    "/mr-crown/chunk-DxrdlfH1.js": "7ecf209836acf63d2dc07561ec6afe39041ca6cf",
+    "/mr-crown/chunk-cmpbMPEl.js": "b98a2b555acf0e0f0d02aae3f1a9be281f1c0f0b",
     "/mr-crown/icons/icon-180.png": "9446f8b557fb7db117089c519970970d53df5fa9",
     "/mr-crown/icons/icon-192.png": "4b98cb224306e02b0e81b578488cea25eada5645",
     "/mr-crown/icons/icon-512.png": "f559a7c2a84a546beb8b26890bed9d9e84b59458",
     "/mr-crown/icons/icon.svg": "b3cf46faf46d3145bf8a5866ea92dd5a7b19018f",
-    "/mr-crown/index.html": "bb2b077e1091eb4c242fc3272c3ba2e38f3b9036",
-    "/mr-crown/main-4ROLRL3M.js": "9246cf2444a22b0e65baa506981ad067f5402321",
+    "/mr-crown/index.html": "57689139a63b36e62e113eb64ef98a7a1354a2f3",
+    "/mr-crown/main-UWYY4VVH.js": "f6390b2b1fa98677182884d5fc6751cbc497f0a2",
     "/mr-crown/manifest.webmanifest": "aa543b32956f06394534f2c7cb4f879080623739",
-    "/mr-crown/styles-2DHIKFNU.css": "498dc7add48e3e93159130bdfed55f8c0214bd0d"
+    "/mr-crown/styles-ZRP2EFKT.css": "880901cedc1476f5c9797a25651a7f9a4d25c270"
   },
   "navigationUrls": [
     {
