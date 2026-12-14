@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797243263169,
+  "timestamp": 1797243355916,
   "index": "/mr-crown/index.html",
   "assetGroups": [
     {
@@ -34,7 +34,7 @@
     "/mr-crown/icons/icon-180.png": "9446f8b557fb7db117089c519970970d53df5fa9",
     "/mr-crown/icons/icon-192.png": "4b98cb224306e02b0e81b578488cea25eada5645",
     "/mr-crown/icons/icon-512.png": "f559a7c2a84a546beb8b26890bed9d9e84b59458",
-    "/mr-crown/icons/icon.svg": "f7dec5b48e1ef59261debb039b31e4c7e93c5320",
+    "/mr-crown/icons/icon.svg": "b3cf46faf46d3145bf8a5866ea92dd5a7b19018f",
     "/mr-crown/index.html": "bb2b077e1091eb4c242fc3272c3ba2e38f3b9036",
     "/mr-crown/main-4ROLRL3M.js": "9246cf2444a22b0e65baa506981ad067f5402321",
     "/mr-crown/manifest.webmanifest": "aa543b32956f06394534f2c7cb4f879080623739",
