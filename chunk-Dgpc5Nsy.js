@@ -1,0 +1,1 @@
+import{t as e}from"./chunk-BJ6AvpaU.js";var o=e.flatMap(t=>t.settings.map(e=>({id:e.id,title:e.title,group:t.group})));var p=new Map(o.map(t=>[t.id,t.title]));var s=t=>p.get(t)??t;export{s as n,o as t};
